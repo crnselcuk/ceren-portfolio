@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#dfe3ea" stroke-width="1"/>
+    </pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#1d3a8f"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f5f6f8"/>
+  <rect width="800" height="450" fill="url(#g)"/>
+
+  <g font-size="17" fill="#121826">
+    <rect x="40" y="95" width="190" height="56" rx="6" fill="#fff" stroke="#1d3a8f" stroke-width="2"/>
+    <text x="135" y="129" text-anchor="middle">Pressure sensors</text>
+    <rect x="40" y="197" width="190" height="56" rx="6" fill="#fff" stroke="#1d3a8f" stroke-width="2"/>
+    <text x="135" y="231" text-anchor="middle">Load cell</text>
+    <rect x="40" y="299" width="190" height="56" rx="6" fill="#fff" stroke="#1d3a8f" stroke-width="2"/>
+    <text x="135" y="333" text-anchor="middle">Thermocouples</text>
+  </g>
+
+  <rect x="320" y="120" width="190" height="210" rx="8" fill="#1d3a8f"/>
+  <text x="415" y="214" text-anchor="middle" font-size="22" font-weight="600" fill="#fff">STM32H7</text>
+  <text x="415" y="242" text-anchor="middle" font-size="16" fill="#c9d4f5">NUCLEO</text>
+
+  <rect x="590" y="197" width="170" height="56" rx="6" fill="#fff" stroke="#e2611f" stroke-width="2"/>
+  <text x="675" y="231" text-anchor="middle" font-size="17" fill="#121826">Test control</text>
+
+  <g stroke="#1d3a8f" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M230 123H275V185H318"/>
+    <path d="M230 225H318"/>
+    <path d="M230 327H275V265H318"/>
+  </g>
+  <path d="M510 225H588" stroke="#e2611f" stroke-width="2" fill="none" marker-end="url(#a)"/>
+
+  <text x="40" y="52" font-size="15" letter-spacing="2" fill="#5b6372">ROCKET MOTOR TEST DAS</text>
+  <text x="40" y="412" font-size="13" fill="#5b6372">Simplified block diagram</text>
+</svg>
