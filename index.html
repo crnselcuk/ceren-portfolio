@@ -275,8 +275,8 @@ body.lang-en [data-lang="tr"]{display:none;}
       <p data-lang="tr">Puura Aerospace'te öğrenci çalışan olarak roket motoru geliştirme testleri için veri toplama sisteminde hem donanım hem yazılım tarafında görev aldım. 2026 yazında ASELSAN Aviyonik ve Güdüm biriminde PLD stajı yaptım; ardından Erasmus+ stajı kapsamında Münih Teknik Üniversitesi (TUM) Astrodinamik Kürsüsü'nde laboratuvarın uzay aracı simülatörü için gömülü ve uçuş yazılımı üzerinde çalıştım.</p>
       <p data-lang="en">At Puura Aerospace, as a working student, I have worked on both the hardware and software of a data acquisition system for rocket motor development tests. In summer 2026 I completed a PLD internship in ASELSAN's Avionics and Guidance Department, followed by an Erasmus+ traineeship at the Technical University of Munich (TUM), Chair of Astrodynamics, where I worked on embedded and flight software for the lab's spacecraft simulator.</p>
 
-      <p data-lang="tr">Puura Aerospace'te ayrıca bir İHA için RATO (roket destekli kalkış) sisteminin güç dağıtım ve aviyonik kartlarını tasarlıyorum. Şubat – Temmuz 2027 arasında Erasmus+ ile Fransa'da ESIGELEC'te (Rouen) değişim dönemimi geçireceğim.</p>
-      <p data-lang="en">Also at Puura Aerospace, I am designing the power distribution and avionics boards of a RATO (rocket-assisted take-off) system for a UAV. From February to July 2027 I will be an Erasmus+ exchange student at ESIGELEC in Rouen, France.</p>
+      <p data-lang="tr">Puura Aerospace'te ayrıca bir İHA için roket destekli kalkış sisteminin güç dağıtım ve aviyonik kartlarını tasarlıyorum. Şubat – Temmuz 2027 arasında Erasmus+ ile Fransa'da ESIGELEC'te (Rouen) değişim dönemimi geçireceğim.</p>
+      <p data-lang="en">Also at Puura Aerospace, I am designing the power distribution and avionics boards of a rocket-assisted take-off system for a UAV. From February to July 2027 I will be an Erasmus+ exchange student at ESIGELEC in Rouen, France.</p>
       <div class="cv-row">
         <a href="assets/cv/Ceren_Selcuk_CV_TR.pdf" target="_blank" class="btn btn-cv">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15V3m0 12-4-4m4 4 4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
@@ -344,9 +344,9 @@ body.lang-en [data-lang="tr"]{display:none;}
       <div class="timeline-company"><a href="https://www.linkedin.com/company/puura-aerospace/" target="_blank" rel="noopener">Puura Aerospace ↗</a></div>
       <ul class="timeline-bullets">
         <li data-lang="tr">Roket motoru geliştirme testleri için veri toplama sisteminde hem donanım hem yazılım tarafında görev aldım.</li>
-        <li data-lang="tr">Bir İHA için RATO sisteminin güç dağıtım ve aviyonik kartlarının tasarımında yer aldım.</li>
+        <li data-lang="tr">Bir İHA için roket destekli kalkış sisteminin güç dağıtım ve aviyonik kartlarının tasarımında yer aldım.</li>
         <li data-lang="en">Worked on both the hardware and software of a data acquisition system for rocket motor development tests.</li>
-        <li data-lang="en">Took part in designing the power distribution and avionics boards of a RATO system for a UAV.</li>
+        <li data-lang="en">Took part in designing the power distribution and avionics boards of a rocket-assisted take-off system for a UAV.</li>
         <li data-lang="tr">Bilimsel makaleye dönüşen bir çalışmanın geliştirilmesinde yer aldım.</li>
         <li data-lang="en">Contributed to work that was later published as a scientific paper.</li>
       </ul>
@@ -501,12 +501,12 @@ body.lang-en [data-lang="tr"]{display:none;}
       </div>
     </div>
     <div class="project-card fade-up" onclick="openModal('rato')">
-      <div class="project-thumb"><img src="assets/img/rato-render.jpg" alt="RATO avionics board 3D model"></div>
+      <div class="project-thumb"><img src="assets/img/rato-render.jpg" alt="Avionics board 3D model"></div>
       <div class="project-body">
         <div class="project-number">PROJECT 07</div>
-        <div class="project-name">RATO — Power &amp; Avionics</div>
-        <p class="project-desc" data-lang="tr">Bir İHA için roket destekli kalkış (RATO) sisteminin güç dağıtım ve aviyonik kartları. Puura Aerospace.</p>
-        <p class="project-desc" data-lang="en">Power distribution and avionics boards for a UAV rocket-assisted take-off (RATO) system. Puura Aerospace.</p>
+        <div class="project-name">Power &amp; Avionics Boards</div>
+        <p class="project-desc" data-lang="tr">Bir İHA için roket destekli kalkış sisteminin güç dağıtım ve aviyonik kartları. Puura Aerospace.</p>
+        <p class="project-desc" data-lang="en">Power distribution and avionics boards for a UAV rocket-assisted take-off system. Puura Aerospace.</p>
         <div class="project-tags"><span class="tag">STM32</span><span class="tag">Altium</span><span class="tag">TI WEBENCH</span><span class="tag">UAV</span></div>
         <div class="project-status"><span class="dot"></span><span data-lang="tr">Devam Ediyor</span><span data-lang="en">In Progress</span></div>
         <div class="view-more">Detayları gör / View details →</div>
@@ -734,13 +734,13 @@ const modals={
     en:{goal:['At Puura Aerospace I worked on the control and data acquisition system used in rocket motor development tests.','Built around an STM32H7 Nucleo board, the system runs test control while collecting pressure sensor, load cell and thermocouple data.'],
        process:['Worked on both the hardware and the software of the system.','During testing we ran into issues with the load cell measurements, which showed me first-hand how much ADC selection and signal processing affect measurement quality.'],
        result:['The system was used in rocket motor tests.','To improve it, I am working on a new hardware design with different ADCs, building on the Digital Signal Processing course I am taking this semester.']}},
-  rato:{label:'PROJECT 07',title:'RATO — Power &amp; Avionics',
+  rato:{label:'PROJECT 07',title:'Power &amp; Avionics Boards',
     imgs:['assets/img/rato-render.jpg','assets/img/rato-board-closeup.jpg'],
     tags:['STM32','Altium Designer','TI WEBENCH','UAV'],
-    tr:{goal:['Puura Aerospace’te bir İHA için roket destekli kalkış (RATO) sisteminin elektronik altyapısını geliştiriyoruz.','Amaç, araçtan gelen gücü sistemin ihtiyaç duyduğu seviyelere güvenle dağıtmak ve sistemi uçuş öncesinde kontrol edebilmek.'],
+    tr:{goal:['Puura Aerospace’te bir İHA için roket destekli kalkış sisteminin elektronik altyapısını geliştiriyoruz.','Amaç, araçtan gelen gücü sistemin ihtiyaç duyduğu seviyelere güvenle dağıtmak ve sistemi uçuş öncesinde kontrol edebilmek.'],
        process:['STM32 tabanlı aviyonik kartı tasarlıyorum.','Güç dağıtım kartındaki DC-DC katlarını TI WEBENCH ve üretici referans tasarımlarından yararlanarak oluşturdum; güç elektroniğini hem bu proje üzerinden hem de bu dönem aldığım Güç Elektroniği dersiyle öğreniyorum.','Şematik ve PCB tasarımını Altium Designer’da yürütüyor, kararlarımı datasheet’lerle belgeliyorum.'],
        result:['Tasarım ve doğrulama çalışmaları sürüyor.']},
-    en:{goal:['At Puura Aerospace we are developing the electronics of a rocket-assisted take-off (RATO) system for a UAV.','The aim is to distribute the vehicle’s power safely to the levels the system needs and to check the system before flight.'],
+    en:{goal:['At Puura Aerospace we are developing the electronics of a rocket-assisted take-off system for a UAV.','The aim is to distribute the vehicle’s power safely to the levels the system needs and to check the system before flight.'],
        process:['Designing the STM32-based avionics board.','Built the DC-DC stages of the power distribution board using TI WEBENCH and manufacturer reference designs; I am learning power electronics through this project and the Power Electronics course I am taking this semester.','Running schematic and PCB design in Altium Designer and documenting decisions with datasheets.'],
        result:['Design and verification work is ongoing.']}}
 };
